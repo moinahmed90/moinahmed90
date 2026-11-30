@@ -1,0 +1,5 @@
+Simple Icons project artwork is released under CC0 1.0 Universal. Individual brand icons may carry separate rights or trademark restrictions; review the Simple Icons legal disclaimer before reuse.
+
+Project: https://github.com/simple-icons/simple-icons
+Disclaimer: https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
